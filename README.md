@@ -1,6 +1,6 @@
 ## Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
 
-I’m Rodrigo Piccilli, a senior at North Carolina State University 🐺 pursuing a B.S. in Computer Science. Originally from Brazil 🇧🇷, I’ve been passionate about software development for over five years.
+I’m Rodrigo Piccilli, a graduate student at UT Austin, pursuing a M.S. in Computer Science. Originally from Brazil 🇧🇷, I’ve been passionate about software development for over five years.
 
 I started my journey focusing on backend development, diving deep into server-side technologies and databases. Recently, I’ve expanded my skill set by exploring the world of web development, and I’ve really enjoyed learning frontend frameworks and building user-friendly interfaces.
 
