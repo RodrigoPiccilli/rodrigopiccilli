@@ -4,7 +4,7 @@ I’m Rodrigo Piccilli, a graduate student at UT Austin, pursuing a M.S. in Comp
 
 I started my journey focusing on backend development, diving deep into server-side technologies and databases. Recently, I’ve expanded my skill set by exploring the world of web development, and I’ve really enjoyed learning frontend frameworks and building user-friendly interfaces.
 
-My mission is to solve real-world business problems with clean, efficient code — making technology accessible and impactful to improve people’s everyday lives.
+My mission is to solve real-world business problems with clean and efficient code, making technology accessible and impactful to improve people’s everyday lives.
 
 I’m eager to apply my skills in full-stack development and continuously grow by learning new tools and methodologies. If you’re interested in collaborating or have opportunities where I can contribute, feel free to reach out!
 
